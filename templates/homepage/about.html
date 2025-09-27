@@ -1,0 +1,155 @@
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+{% include 'expendable/head.html' %}
+
+<body id="top">
+<style>
+    .card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    margin-left: 25%;
+    border-radius: 50%;
+    object-fit: cover;
+    width: 150px;
+    height: 150px;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.card-title {
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+blockquote {
+    font-style: italic;
+    color: #555;
+}
+
+.team-member {
+    background-color: #fff;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .card {
+        margin-bottom: 20px;
+    }
+}
+
+</style>
+{% include 'expendable/chatbot_and_loading.html' %}
+
+<div class="site-wrap">
+
+    <!-- NAVBAR -->
+    {% include 'expendable/navbar.html' %}
+
+    <!-- HOME -->
+    <section class="section-hero overlay inner-page bg-image"
+             style="background-image: url('{% static "images/hero_1.jpg" %}');" id="home-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7">
+                    <h1 class="text-white font-weight-bold">Developers</h1>
+                    <div class="custom-breadcrumbs">
+                        <a href="{% url 'homepage' %}">Home</a> <span class="mx-2 slash">/</span>
+                        <span class="text-white"><strong>Developers</strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="site-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <!-- Team Member Card -->
+                <div class="col-lg-4 mb-4">
+                    <div class="card team-member">
+                        <img src="{% static 'images/redwan.jpg' %}" alt="Redwan Ahmed Utsab" class="card-img-top img-fluid" height="300px" width="300px">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Redwan Ahmed Utsab</h4>
+                            <p class="lead">Machine Learning & Software Engineer</p>
+                            <blockquote>"If you look at what you have in life, you'll always have more. If you look at what you don’t have in life, you’ll never have enough."</blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Another Team Member Card -->
+                <div class="col-lg-4 mb-4">
+                    <div class="card team-member">
+                        <img src="{% static 'images/anik.jpg' %}" alt="Istiak Ahmed Anik" class="card-img-top img-fluid" height="300px" width="300px">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Istiak Ahmed Anik</h4>
+                            <p class="lead">Full Stack Web Developer</p>
+                            <blockquote>"Success is not the key to happiness. Happiness is the key to success."</blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Repeat for other team members -->
+                <div class="col-lg-4 mb-4">
+                    <div class="card team-member">
+                        <img src="{% static 'images/koushik.jpg' %}" alt="Koushik Ahmed" class="card-img-top img-fluid" height="300px" width="300px">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Koushik Ahmed</h4>
+                            <p class="lead">Software Quality & Testing Assurance</p>
+                            <blockquote>"Your time is limited, so don't waste it living someone else's life."</blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="card team-member">
+                        <img src="{% static 'images/mokit.jpeg' %}" alt="Junaed Rahman Mokit" class="card-img-top img-fluid" height="300px" width="300px">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Junaed Rahman Mokit</h4>
+                            <p class="lead">Full Stack Web Developer</p>
+                            <blockquote>"Challenges are what make life interesting."</blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="card team-member">
+                        <img src="{% static 'images/mahin.jpeg' %}" alt="Mahin Mahmud" class="card-img-top img-fluid" height="300px" width="300px">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Mahin Mahmud</h4>
+                            <p class="lead">Machine Learning Engineer</p>
+                            <blockquote>"The biggest risk is not taking any risk."</blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 bg-image fixed overlay"
+             style="background-image: url('{% static 'images/hero_1.jpg' %}');">
+    </section>
+
+    {% include 'expendable/footer.html' %}
+
+</div>
+
+{% include 'expendable/include.html' %}
+
+</body>
+</html>
